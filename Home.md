@@ -2,6 +2,8 @@
 Bacterial Genomics is an online course that teaches students how to perform genomic analyses on bacterial sequence data using cloud computing
 resources. The course was created in 2024 by Steve George Odette affiliated to p79. 
 
+**Note: This course is continuously being updated. By the time you are here, some or most of the modules will not have beeen complete. However, the available material is just sufficient to get you started. Or when complete, the material will be constantly adjusted at no inconvenience.**
+
 **Following Along**
 
 This course provides all the resources you need to follow along and complete the analyses yourself. Here's what you'll need:
