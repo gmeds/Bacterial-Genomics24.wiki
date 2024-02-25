@@ -4,7 +4,7 @@ resources. The course was created in 2024 by Steve George Odette affiliated to p
 
 **Note: This course is continuously being updated. By the time you are here, some or most of the modules will not have beeen complete. However, the available material is just sufficient to get you started. Or when complete, the material will be constantly adjusted at no inconvenience.**
 
-**Following Along**
+## **Following Along**
 
 This course provides all the resources you need to follow along and complete the analyses yourself. Here's what you'll need:
 * An AWS account: follow the instructions in Module 2 to set this up
@@ -14,7 +14,7 @@ This course provides all the resources you need to follow along and complete the
 
 We recommend going through the lectures first to get the conceptual foundations. Then follow the lab manuals step-by-step to do the hands-on analyses. The manuals provide the full commands and examples for you to follow.
 
-# Getting Help
+## Getting Help
 
 If you run into bugs or other issues with any of the course materials, please file an issue on the course GitHub repo so we can track it:
 
@@ -24,7 +24,7 @@ If you run into bugs or other issues with any of the course materials, please fi
 * Specify which lab or lecture materials the issue is related to
 * Include any error messages, screenshots, or other relevant details
 
-**Follow these steps to file an issue if you encounter a problem with the course materials:**
+### **Follow these steps to file an issue if you encounter a problem with the course materials:**
 1. Go to the course GitHub [repository)(https://github.com/gmeds/Bacterial-Genomics24.git) 
 2. In the top navigation bar, click "Issues"
 3. Click the green "New issue" button to open a new issue form.
